@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami | TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="image/logo.png" alt="Logo"></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="kontak.html" class="active">Kontak</a></li>
+                <li><button id="darkModeToggle" class="btn-icon"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container contact-section">
+        <h1 class="section-title">Hubungi Kami</h1>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <h3>Telepon</h3>
+                <p>00180300650029</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p>service.id@support.mi.com</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Alamat</h3>
+                <p>One Pacific Place, Suite 9 H-K, Jl. Jenderal Sudirman, Kav. 52 – 53, Lot 3 & 5, Jakarta Selatan, 12190, Indonesia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container contact-form-section" style="padding-top: 0;">
+        <h2 class="section-title">Kirim Pesan Langsung</h2>
+        <form class="contact-form" action="#" method="POST">
+            <input type="text" name="nama" placeholder="Nama Lengkap Anda" required>
+            <input type="email" name="email" placeholder="Alamat Email Anda" required>
+            <input type="tel" name="telepon" placeholder="Nomor Telepon / WhatsApp" required>
+            <input type="text" name="subjek" placeholder="Subjek Pesan" required>
+            <textarea name="pesan" rows="6" placeholder="Tulis pesan atau pertanyaan Anda di sini secara rinci..." required></textarea>
+            <button type="submit" class="btn-primary">Kirim Pesan Sekarang</button>
+        </form>
+    </section>
+
+    <footer><p>&copy; 2026 TechStore Indonesia. All Rights Reserved.</p></footer>
+    <button id="backToTop" title="Kembali ke Atas"><i class="fas fa-arrow-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>
